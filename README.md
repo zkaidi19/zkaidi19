@@ -23,5 +23,5 @@ An independent bilingual card game, playable in the browser in English and Chine
 - 💬 Fluent in English and Mandarin
 
 ### Connect
-- 🔗 [LinkedIn](https://www.linkedin.com/in/kaidi-zhang-6a862a2b0)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/zkaidi)
 - ✉️ [zkaidi@umich.edu](mailto:zkaidi@umich.edu)
